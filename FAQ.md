@@ -7,8 +7,12 @@ To change the port number of PostgreSQL Portable you will need to edit two files
   i.e. `PGPORT=6543`
 
 * _**.\PostgreSQLPortable\Data\data\postgresql.conf**_
-  Within the `CONNECTIONS AND AUTHENTICATION` section uncommend the `port` setting and change its value to the desired port number:
+  Within the `CONNECTIONS AND AUTHENTICATION` section un-comment the `port` setting and change its value to the desired port number:
 
   `port=6543`
 
 Once completed relaunch your PostgreSQL Portable application and you should be connected on the new port number.
+
+## Do I Have To Use The PortableApps.com Platform
+
+No, the PostgreSQL Portable application will work with the PortableApps.com Platform. Just download, install to your _portable_ area and run.
