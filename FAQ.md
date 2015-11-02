@@ -17,4 +17,4 @@ Once completed relaunch your PostgreSQL Portable application and you should be c
 
 ## Do I Have To Use The PortableApps.com Platform
 
-No, the PostgreSQL Portable application will work with the PortableApps.com Platform. Just download, install to your _portable_ area and run.
+No, the PostgreSQL Portable application will work with or without the PortableApps.com Platform. Just download, install to your _portable_ area and run.
